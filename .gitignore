@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Lab 03: робочий файл SQLite не додається до Git
+Labs/Lab03/data/*.sqlite3
+Labs/Lab03/data/*.sqlite3-*
+Labs/Lab03/data/*.db
+Labs/Lab03/data/*.db-*

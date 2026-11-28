@@ -19,9 +19,9 @@ def log_event(func):
         try:
             result = func(*args, **kwargs)
             status = "success" if result else "failure"
-        except Exception as e:
+        except Exception:
             status = "failure"
-            raise 
+            raise
         finally:
             log_entry = {
                 "event": func.__name__,

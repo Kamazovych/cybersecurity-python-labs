@@ -1,0 +1,9 @@
+Domain,Issuer,DaysLeft,Status,SignatureAlg
+ok.example.invalid,Let's Encrypt,40,OK,sha256WithRSAEncryption
+soon.example.invalid,Let's Encrypt,-10,EXPIRED,sha256WithRSAEncryption
+expired.example.invalid,DigiCert,-30,EXPIRED,sha256WithRSAEncryption
+weak-sha1.example.invalid,Legacy CA,73,WARNING,sha1WithRSAEncryption
+weak-md5.example.invalid,Legacy CA,104,WARNING,md5WithRSAEncryption
+ecdsa.example.invalid,Sectigo,42,OK,ecdsa-with-SHA256
+warning-edge.example.invalid,DigiCert,7,WARNING,sha256WithRSAEncryption
+later.example.invalid,Sectigo,316,OK,sha384WithRSAEncryption
