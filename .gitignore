@@ -222,3 +222,6 @@ Labs/Lab03/data/*.sqlite3
 Labs/Lab03/data/*.sqlite3-*
 Labs/Lab03/data/*.db
 Labs/Lab03/data/*.db-*
+
+# Службова папка з файлами, які надсилає Claude: не для репозиторію
+Claude outputs/
